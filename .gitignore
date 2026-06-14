@@ -1,0 +1,19 @@
+# Quarto build output and cache
+/_book/
+/.quarto/
+*.quarto_ipynb
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Private project notes (do not publish)
+CLAUDE.md
+
+**/*.quarto_ipynb
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/

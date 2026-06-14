@@ -1,0 +1,25 @@
+---
+title: "A Note on Where This Book Came From"
+author:
+  - name: "Matthew Kuch"
+    email: kuch.matthew@gmail.com
+date: "2026"
+---
+
+This book grew out of an older one.
+
+In 1907, the English writer William J. Dawson published a short book called *The Quest of the Simple Life*. He had spent twenty years at a desk in London, worn down by the noise and the crowds, until he finally left the city for a quiet cottage and wrote down what happened next. I came across it because Morgan Housel, a writer I admire, mentioned it. I started reading and almost stopped, because the language is more than a hundred years old and hard to get through. But the heart of it would not let me go, because it was telling my own story.
+
+So I borrowed his title, and the shape of his argument, and rebuilt everything else around my own life in Uganda. His book is in the public domain, which is what made this possible. You can find the full citation below if you would like to read the original.
+
+Beyond this page, I will not mention it again. The life in these chapters is mine. The country in them is ours. I went looking for real stories from our own time and place to sit beside every idea, the way Morgan Housel never lets a point stand on theory alone. So in these pages you will meet the Kampala commuter who loses fifty-two days a year to traffic, the family fighting over a kibanja, the couple bankrupting themselves over a kwanjula, and the planners who say Kampala will hold fifteen million people by 2040.
+
+One honest warning before we start. I am not a neutral narrator. I left the city. I am, in a sense, arguing for a choice I already made, which means you should read me with healthy suspicion. I have tried to earn your trust by giving the other side its strongest possible case, especially near the end. Whether I succeed is for you to judge.
+
+Let us begin.
+
+------------------------------------------------------------------------
+
+::: {.callout-note appearance="simple"}
+**Source of the original idea:** Dawson, W. J., 1907. *The Quest of the Simple Life*. London: Hodder & Stoughton. (Public domain.)
+:::

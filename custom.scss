@@ -1,0 +1,87 @@
+/*-- scss:defaults --*/
+$primary: #5f7a52;
+$link-color: #5f7a52;
+$font-family-sans-serif: "Segoe UI", Arial, sans-serif;
+$body-color: #2f2f2b;
+
+/*-- scss:rules --*/
+
+/* Title banner styling */
+.quarto-title-banner {
+  background-color: #2c3327;
+}
+
+.quarto-title-banner .title {
+  color: #f4f1e8;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+}
+
+.quarto-title-banner .subtitle {
+  color: #e7e2d2;
+  font-style: italic;
+}
+
+/* Reading width and rhythm */
+main.content {
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+/* TOC active link styling */
+.sidebar nav[role=doc-toc] ul > li > a.active,
+.sidebar nav[role=doc-toc] ul > li > ul > li > a.active {
+  border-left: 1px solid $primary;
+  color: $primary !important;
+}
+
+/* Heading spacing */
+h1 {
+  padding-top: 10px;
+}
+
+h2, h3 {
+  padding-top: 20px;
+}
+
+/* Callout styling */
+.callout {
+  border-radius: 0;
+}
+
+/* Chapter illustration images */
+.chapter-illustration {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Reflection / takeaway boxes */
+.reflection {
+  background-color: #f1f0e6;
+  border-left: 4px solid $primary;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.reflection h3 {
+  color: darken($primary, 10%);
+  padding-top: 0;
+}
+
+/* Part divider pages */
+.part-page {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.part-page p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 1rem auto;
+  color: #555;
+}

@@ -1,0 +1,52 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "The Quest of the Simple Life"
+  subtitle: "A 2026 Retelling, from the Rush of Kampala to a Slower Life in Kiwenda"
+  author: "Matthew Kuch"
+  date: "2026"
+  reader-mode: true
+  page-navigation: true
+  search: true
+  repo-url: https://github.com/bk-advisors/simple-life-book
+  sidebar:
+    style: floating
+  chapters:
+    - index.qmd
+    - preface/index.qmd
+    - part: "Part 1: The Bondage of the City"
+      chapters:
+        - 01-house-of-bondage/index.qmd
+        - 02-best-out-of-life/index.qmd
+        - 03-living-vs-getting-a-living/index.qmd
+    - part: "Part 2: The Longing and the Search"
+      chapters:
+        - 04-earth-hunger/index.qmd
+        - 05-health-and-money/index.qmd
+        - 06-search-for-a-place/index.qmd
+    - part: "Part 3: The Simple Life, Found"
+      chapters:
+        - 07-finding-my-place/index.qmd
+        - 08-buying-happiness/index.qmd
+        - 09-how-we-live/index.qmd
+        - 10-neighbours/index.qmd
+    - part: "Part 4: The Reckoning and the Road Ahead"
+      chapters:
+        - 11-wounds-of-a-friend/index.qmd
+        - 12-am-i-right/index.qmd
+        - 13-city-of-the-future/index.qmd
+    - about/index.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+    css: custom.css
+    toc: true
+    toc-location: left
+    number-sections: false
+    fig-cap-location: margin
+    title-block-banner: true
+    title-block-banner-color: "black"

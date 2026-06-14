@@ -1,0 +1,60 @@
+---
+title: "Chapter 5: Health and Money"
+subtitle: "On the two sums that turn a wish into a decision"
+author:
+  - name: "Matthew Kuch"
+    email: kuch.matthew@gmail.com
+date: "2026"
+---
+
+For years I told myself I wanted to leave the city, and for years I did nothing about it. A wish is easy. It costs nothing and commits you to nothing. You can complain about your life for a decade without ever changing it, and an opinion only becomes powerful when it hardens into a conviction you are willing to act on.
+
+What turned my wish into a conviction was two things, and they are the two sums you actually have to do before you can move. Health and money.
+
+## The first sum: what the city does to your body
+
+Start with health, because it is the one we ignore until it sends us a bill.
+
+Something is happening to Ugandan bodies, and it is happening fastest in the cities. Non-communicable diseases, the lifestyle illnesses like high blood pressure, diabetes, and heart disease, now account for about a third of all deaths in the country. In urban areas, hypertension has been measured at somewhere between a quarter and a third of adults. In rural areas it is lower, though rising too. And here is the frightening part. Only about eight percent of people with high blood pressure in Uganda even know they have it. The rest are walking around with it undiagnosed, in a city that quietly feeds the problem.
+
+Researchers are blunt about the cause. The rise tracks rapid urbanisation, changing diets, and sedentary living. In plain terms: we sit in jams instead of walking, we eat fried and packaged food instead of fresh, we are stressed, we sleep badly, and we move less. The city does this to you slowly, so slowly you mistake it for normal.
+
+I felt it in my own body before I could name it. The headaches. The low afternoons. Waking up tired no matter how long I had slept. I will not pretend my move to Kiwenda cured anything dramatic. But I sleep better here. I move more. The air does not taste of exhaust. My weekends restore me instead of merely letting me recover enough to face Monday. Health, it turns out, is not just the absence of disease. It is a level of daily aliveness, and the city had quietly lowered mine for years without my noticing.
+
+## The second sum: how much is actually enough
+
+The harder sum is the money one, because this is where fear lives. Here is an exercise worth actually doing.
+
+Take a sheet of paper and make two columns. In the first, list your truly unavoidable costs, the ones you would carry anywhere: food, clothes, some schooling, basic shelter. In the second, list the costs that exist only because you live in the city and would vanish if you left: the expensive rent, the daily bought lunches, the transport, the clothes worn only to look respectable, the school chosen for its name.
+
+When you add it up, a large part of a city income turns out to be in that second column. It is not really income at all. It is a tax you pay simply for the privilege of earning in that exact place. The number on your payslip is more apparent than real, because the city takes its cut before you ever touch it.
+
+Almost nobody does this sum. We look at the big salary the city offers and feel rich, and never subtract the cost of earning it there. Do the subtraction honestly and a strange thing often appears. The smaller income somewhere cheaper can leave you with more at the end of the month, and far more at the end of the year, than the bigger income in Kampala. You were not poorer for leaving. You were being quietly robbed for staying.
+
+I did my own version of this before Kiwenda. I added up what the city was really costing me. The rent, yes, but also the fuel, the time, the small constant bleed of daily city spending, and the health and hours I could not put a number on but knew were real. The case for leaving was stronger than my fear had let me see.
+
+## When life does the sum for you
+
+There is one more thing worth saying, and it is the part where these stories usually turn.
+
+A great many people are waiting, without admitting it, for a crisis to force the change they were too scared to choose. The redundancy. The illness. The company that folds. They cling to the security of the city job as though it were solid ground. And then the crisis comes, and very often they discover that the thing they feared most was the thing that set them free. The job was never as secure as it felt, and life on the other side of losing it was wider than they imagined.
+
+The lesson is not to go looking for crisis. It is to notice that the security you are clinging to may be far less solid, and far less worth clinging to, than it seems, so that you can choose your change before it is chosen for you.
+
+## Why both sums matter
+
+You need both columns, health and money, together. A wish to leave built on health alone is sentiment, and sentiment fades. A wish built on money alone is just arithmetic, and arithmetic can be argued with. But when you can see clearly that the city is costing you both your vitality and a hidden tax on your income, the wish finally has enough weight to move you. That is the moment it stops being a daydream and becomes a decision.
+
+::: {.reflection}
+### A thought to carry
+
+Do the two columns this week. On one side, write what you would spend on the real essentials anywhere. On the other, write what you spend only because you live where you live. Then, separately, ask the question no payslip asks: what is this place doing to my body and my energy? Most people have never put both answers in front of their own eyes at the same time. When you do, the decision often makes itself.
+:::
+
+------------------------------------------------------------------------
+
+# Sources
+
+-   PLOS Global Public Health / medRxiv, *Changes in the prevalence of common risk factors for non-communicable diseases in Uganda between 2014 and 2023*. Available at: <https://www.medrxiv.org/content/10.1101/2024.09.04.24313080v1>
+
+-   PLOS Global Public Health, *Hypertension screening, prevalence, treatment and control at a large private hospital in Kampala*. Available at: <https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000386>

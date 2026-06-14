@@ -1,0 +1,23 @@
+---
+title: "About the Author"
+subtitle: "Matthew Kuch"
+author:
+  - name: "Matthew Kuch"
+    email: kuch.matthew@gmail.com
+date: "2026"
+---
+
+Matthew Kuch is a Ugandan management consultant who has spent his career working on hard problems, first in the city and now from outside it.
+
+He began at Deloitte Consulting in Kampala between 2012 and 2014, then spent the years from 2015 to 2021 at the Clinton Health Access Initiative, working on health systems and the financing that decides whether they function. When the COVID-19 pandemic pushed his work online in 2020, the change stuck. His work stayed remote, so he did what this book is about. He left the city.
+
+He now lives and works in Kiwenda, a semi-rural town in Wakiso district about 28 kilometres from the centre of Kampala, in a house he built himself. The slower pace of that life, set against the rush of his earlier years in the city, is what moved him to write this book.
+
+When he is not consulting, Matthew writes. His essays, published to a steady readership, tend to take one clear idea, set it on a real Ugandan story, and follow it honestly wherever it leads. He has written on health financing and why this country underfunds its hospitals, on game theory and political corruption, on inequality and the Matthew Effect, and on the public-health cost of our elections. The same approach shapes this book.
+
+He is also the author of *Modern House Building in Africa 101*, a practical guide drawn from his own experience of building a home in Uganda.
+
+## Contact
+
+-   **Email:** kuch.matthew@gmail.com
+-   **GitHub:** [github.com/bk-advisors](https://github.com/bk-advisors)
